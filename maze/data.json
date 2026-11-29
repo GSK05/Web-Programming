@@ -2,5 +2,7 @@
   "code": "tds-9485d1e1c3",
   "orders": 14,
   "revenue": 3196,
-  "top_item": "idli"
+  "top_item": "idli",
+  "version": 2,
+  "currency": "INR"
 }
