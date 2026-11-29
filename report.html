@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="tds-maze" content="tds-9485d1e1c3">
+  <title>Regional Revenue Report</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: 32px 20px; background: #0b1020; color: #f4f7ff; font: 16px/1.6 system-ui, sans-serif; }
+    main { width: min(760px, 100%); margin: 5vh auto; padding: clamp(24px, 5vw, 44px); border: 1px solid #2c3c5b; border-radius: 22px; background: #131c31; }
+    .eyebrow { color: #7dd3fc; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; }
+    h1 { margin: 8px 0 24px; font-size: clamp(2rem, 6vw, 3rem); }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 12px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #2c3c5b; }
+    th { color: #7dd3fc; background: #1b2a43; }
+    td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: #1a2942; }
+    .total { margin-top: 22px; color: #aab6cf; }
+    a { color: #7dd3fc; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">TDS Maze · tds-9485d1e1c3</div>
+    <h1>Regional revenue report</h1>
+    <table>
+      <thead><tr><th>Region</th><th>Revenue</th></tr></thead>
+      <tbody>
+        <tr><td>South</td><td>1,258</td></tr>
+        <tr><td>North</td><td>622</td></tr>
+        <tr><td>East</td><td>572</td></tr>
+        <tr><td>West</td><td>546</td></tr>
+      </tbody>
+    </table>
+    <p class="total">Total revenue: <strong>2,998</strong></p>
+    <p><a href="/Web-Programming/">Back to home</a></p>
+  </main>
+</body>
+</html>
